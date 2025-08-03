@@ -1,0 +1,106 @@
+.pricing-card {
+    background-color: #000;
+    color: white;
+    padding: 2rem;
+    border-radius: 20px;
+    width: 400px;
+    margin: auto;
+    font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .title {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+  
+  .cancel-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: transparent;
+    border: 1px solid #444;
+    color: #ccc;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+  }
+  
+  .divider {
+    border: none;
+    border-top: 1px dashed #444;
+    margin: 1.2rem 0;
+  }
+  
+  .price-section {
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin: 1rem 0;
+  }
+  
+  .per-month {
+    font-size: 1rem;
+    color: #ccc;
+    margin-left: 6px;
+  }
+  
+  .features-box {
+    background-color: #222;
+    padding: 1.5rem 1rem 1rem;
+    margin: 1rem 0;
+    border-radius: 12px;
+    position: relative;
+  }
+  
+  .tag {
+    position: absolute;
+    top: -14px;
+    left: 20px;
+    background-color: #333;
+    color: #aaa;
+    font-size: 0.65rem;
+    font-weight: 600;
+    padding: 2px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .features-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 4px;
+    font-size: 0.75rem;
+    line-height: 1.4; 
+  }
+  
+  .cta-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ff5c00;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 12px auto 0;
+    width: fit-content;
+  }
+  
+  .smiley {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 90px;
+    height: 90px;
+    transform: translate(35%, 35%);
+  }

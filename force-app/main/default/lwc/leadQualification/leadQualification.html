@@ -1,0 +1,80 @@
+<template>
+    <lightning-card title="Lead Qualification Questionnaire" icon-name="action:question_post_action">
+        <div class="slds-var-m-bottom_small">
+            <lightning-input
+                        class="slds-var-m-bottom_small"
+                        label="Name of your company"
+                        onchange={handleInputChangeName}
+                        placeholder="Company Name"
+                        value={leadName}
+                        required
+            ></lightning-input>
+            <div class="slds-var-m-bottom_small">
+                <strong>Please answer the following questions, then click on Qualify Lead.</strong>
+            </div>
+        </div>
+         <lightning-combobox 
+                    class="slds-var-m-bottom_small"
+                    label={question1}
+                    value={answerQ1}
+                    onchange={handleInputQ1}
+                    placeholder="Select an answer"
+                    options={optionsQ1}
+                    required
+        ></lightning-combobox>
+         <lightning-combobox 
+                    class="slds-var-m-bottom_small"
+                    label={question2}
+                    value={answerQ2}
+                    onchange={handleInputQ2}
+                    placeholder="Select an answer"
+                    options={optionsQ2}
+                    required
+        ></lightning-combobox>
+        <lightning-combobox 
+                    class="slds-var-m-bottom_small"
+                    label={question3}
+                    value={answerQ3}
+                    onchange={handleInputQ3}
+                    placeholder="Select an answer"
+                    options={optionsQ3}
+                    required
+        ></lightning-combobox>
+        <lightning-combobox 
+                    class="slds-var-m-bottom_small"
+                    label={question4}
+                    value={answerQ4}
+                    onchange={handleInputQ4}
+                    placeholder="Select an answer"
+                    options={optionsQ4}
+                    required
+        ></lightning-combobox>
+        <lightning-combobox 
+                    class="slds-var-m-bottom_small"
+                    label={question5}
+                    value={answerQ5}
+                    onchange={handleInputQ5}
+                    placeholder="Select an answer"
+                    options={optionsQ5}
+                    required
+        ></lightning-combobox>
+         <lightning-button 
+                variant="brand" 
+                label="Qualify Lead" 
+                disabled={isQualifyDisabled}
+                onclick={handleClick}
+        ></lightning-button>
+    </lightning-card>
+    <template lwc:if={showMessage}>
+        <lightning-card title="Result">
+            <div class="slds-var-m-bottom_small">
+                <div class={isApproved}>{message}</div>
+            </div>
+            <lightning-button 
+                    variant="brand" 
+                    label="Close" 
+                    onclick={handleAccept}
+            ></lightning-button>
+        </lightning-card>
+    </template>
+</template>

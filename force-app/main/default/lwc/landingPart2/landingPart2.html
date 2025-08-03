@@ -1,0 +1,19 @@
+<template>
+    <section class="services-section">
+        <h2 class="section-title">What We Do</h2>
+        <div class="cards-container">
+        <template for:each={services} for:item="service">
+          <div key={service.title} class="service-card">
+            <lightning-icon 
+              icon-name={service.icon} 
+              alternative-text={service.title} 
+              size="large" 
+              title={service.title}>
+            </lightning-icon>
+            <h3>{service.title}</h3>
+            <p>{service.description}</p>
+          </div>
+        </template>
+      </div>
+    </section>
+  </template>

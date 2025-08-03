@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Lead Assessment" icon-name="action:approval">
+        <lightning-datatable
+            key-field="Id"
+            data={leads}
+            columns={columns}
+            show-row-number-column
+            hide-checkbox-column
+            onrowaction={handleRowAction}
+        ></lightning-datatable>
+    </lightning-card>
+</template>
