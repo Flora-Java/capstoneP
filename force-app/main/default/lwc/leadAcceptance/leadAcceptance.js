@@ -48,7 +48,13 @@ export default class LeadAcceptance extends LightningElement {
         })
         .catch(error => {
             const errorMessage = error?.body?.message || error?.message || 'Unknown error';
-            this.showToast('Error approving/rejecting that lead', errorMessage, 'error');
+            
+            Toast.show({
+                label: 'Error message',
+                title: 'Error',
+                message: `This is the error: ${errorMessage} `,
+                variant: 'error' 
+            });
         }) 
     }
 // update staus of lead

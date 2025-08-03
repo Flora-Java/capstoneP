@@ -6,7 +6,7 @@ public with sharing class LeadQualificationController {
         System.debug('Inside qulify lead');
         if(q1 != 'd' && q2 == 'c'&& q3 == 'a'&& q4 != 'a'&& q5 == 'd') {
             System.debug('Inside IF qulified');
-            message = 'Congratulations you case qualify!';
+            message = 'Congratulations your case qualify!';
             Map<String, String> q1Answers = new Map<String, String>{
                 'a' => 'We have a complex custom-coded org.',
                 'b' => 'We have a lot of automation, but it\'s messy.',

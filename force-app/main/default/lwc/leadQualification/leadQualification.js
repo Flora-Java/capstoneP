@@ -61,7 +61,7 @@ export default class LeadQualification extends LightningElement {
     };
 // flag to disable button in case one of the required fields has no information
     get isQualifyDisabled() {
-        return !this.answerQ1 || !this.answerQ2 || !this.answerQ3 || !this.answerQ4 || !this.answerQ5 || !leadName;
+        return !this.answerQ1 || !this.answerQ2 || !this.answerQ3 || !this.answerQ4 || !this.answerQ5 || !this.leadName;
     }
 
     get isApproved() {
